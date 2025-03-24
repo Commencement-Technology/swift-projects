@@ -37,10 +37,22 @@
 | 31  | [**Dice**](31-dice)                               | A dice app.                                                                     |
 | 32  | [**SnowSeeker**](32-snowseeker)                   | A skier app to browse ski resorts around the world, optimized for iPad.         |
 
+## Get Inspired
+
+Check out our [**collection of articles**](https://www.onbusinessplan.com/) for those beginning their Swift journey. Find tips, tricks, and motivational content to keep you engaged and motivated throughout your learning process.
+
+## Playground
+
+[Check the playground](playground) if you want to learn Swift syntax first.
+
+## Acknowledgments
+
 These projects are adapted from various sources:
 
 - [SwiftUI Tutorial for Beginners](https://www.youtube.com/watch?v=F2ojC6TNwws) by Chris Ching - CodeWithChris (2021)
 - [Head First Swift](https://www.amazon.com/Head-First-Swift-Anthony-Gray/dp/1491922850) by Jon Manning and Paris Buttfield-Addison (2021)
 - [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) by Paul Hudson - Hacking with Swift (2022)
 
-Check the [playground](playground) if you want to learn Swift syntax first.
+## Show Your Support
+
+If you find these projects helpful or interesting, please consider starring the repository. It's a simple gesture that helps to boost the visibility of the project and show appreciation for the effort put into creating it. Additionally, if you'd like to support my work further, you can [**become a sponsor**](https://github.com/sponsors/solygambas). Your support is greatly appreciated. Thank you!
